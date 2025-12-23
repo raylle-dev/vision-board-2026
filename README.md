@@ -1,4 +1,4 @@
-# Vision Board 2026
+# Vision Board 2026✨
 
 Projeto web interativo desenvolvido com foco 
 em design minimalista e experiência do usuário.
