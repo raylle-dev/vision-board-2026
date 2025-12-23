@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Vision Board 2026</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500&family=Inter:wght@300;400&display=swap" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/html2canvas@1.4.1/dist/html2canvas.min.js"></script>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- INTRO -->
+  <section class="intro" id="intro">
+    <div class="stars">✦ ✧ ✦ ✧ ✦</div>
+    <h1>Vision Board 2026
+         </h1>
+    <button class="enter-btn" onclick="entrar()">entrar</button>
+  </section>
+
+  <!-- BOARD -->
+  <main class="board hidden" id="board">
+    <header class="top">
+      <h2 class="board-title">
+        <span class="star">✦</span>
+        Vision Board 2026
+        <span class="star">✧</span>
+      </h2>
+
+      <div class="controls">
+        <select id="doodleSelect">
+          <option value="stars">✦ estrelas</option>
+          <option value="flowers">✿ flores</option>
+          <option value="hearts">♡ corações</option>
+        </select>
+
+        <button id="export">exportar</button>
+
+        <label class="add-photo">
+          +
+          <input type="file" accept="image/*" id="upload">
+        </label>
+      </div>
+    </header>
+
+    <section class="grid" id="grid" data-doodle="stars"></section>
+  </main>
+<script src="https://cdn.jsdelivr.net/npm/html2canvas@1.4.1/dist/html2canvas.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
