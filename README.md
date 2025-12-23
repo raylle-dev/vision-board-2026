@@ -1,7 +1,7 @@
 # Vision Board 2026
 
 Projeto web interativo desenvolvido com foco 
-em design retrô minimalista e experiência do usuário.
+em design minimalista e experiência do usuário.
 
 O Vision Board 2026 permite que o usuário organize imagens, 
 escreva significados pessoais, reorganize os elementos livremente e 
