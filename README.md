@@ -27,7 +27,7 @@ notebook quanto em dispositivos móveis.
 Interface inspirada na estética minimalista,priorizando leveza, 
 organização e liberdade criativa para o usuário.
 
-## 👩‍💻 Sobre mim
+## 👩🏻‍💻 Sobre mim
 Desenvolvedora Front-end com foco em projetos autorais e funcionais, 
 unindo design e código para criar experiências web claras e intuitivas.
 
